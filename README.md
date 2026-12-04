@@ -8,8 +8,9 @@ Cortesito Cr7
 
 ## Integrantes
 <!-- Una persona por línea: nombre — código del pasaporte del evento. Máximo cuatro personas. -->
-Gustavo Restrepo Muñoz — PENDIENTE
-Cristopher Arias Contreras — PENDIENTE
+Gustavo Restrepo Muñoz — CH-585
+Cristopher Arias Contreras — CH-684
+Juan Esteban Tobon — CH-493
 
 ## App en PartyRock
 <!-- Peguen la URL pública que copiaron al compartir la app. -->
